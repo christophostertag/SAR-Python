@@ -1,3 +1,5 @@
+
+
 # Detecting persons using temporal difference
 
 <span style="font-size:larger;">
@@ -40,7 +42,7 @@ common.get_image_sets(
         timesteps=range(-3, 4),
         views=range(10),
         cropx=0,
-        size_filter: Optional[Tuple[int]] = (1024, 1024, 3),
+        size_filter=(1024, 1024, 3),
         sets=1,
 )
 ```
